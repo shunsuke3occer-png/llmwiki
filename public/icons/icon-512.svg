@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="76" fill="#1e40af"/>
+  <text x="256" y="282.85" font-family="Arial, sans-serif" font-size="179" font-weight="bold" fill="white" text-anchor="middle">W</text>
+  <text x="256" y="408.15000000000003" font-family="Arial, sans-serif" font-size="62" fill="#93c5fd" text-anchor="middle">LLM</text>
+</svg>
